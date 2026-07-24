@@ -24,7 +24,7 @@ From Youtube:
 1. Download the latest release.
 2. Extract the ZIP.
 3. In Streamer Bot, enable WebSocket Server
-4. Open file called "index.html"
+4. Open file called "widget.html"
 5. Click "Copy OBS URL"
 6. Paste in OBS in a Browser Source URL
 
