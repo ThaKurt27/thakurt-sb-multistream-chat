@@ -3,7 +3,7 @@ A chat widget made to use with Streamer Bot
 
 # Twitch & YouTube Chat Widget with Alert support
 
-A Streamer.bot widget that displays, can be customized:
+A Streamer.bot widget that displays:
 
 From Twitch:
 - Chat messages
@@ -19,6 +19,12 @@ From Youtube:
 - Memberships
 - Gifted Memberships
 
+From Kick:
+- Chat Messages
+- Follows
+- Subscriptions
+- Cheers
+  
 ## Installation
 
 1. Download the latest release.
