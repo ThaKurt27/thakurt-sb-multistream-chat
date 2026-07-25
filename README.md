@@ -1,3 +1,6 @@
+<img width="1280" height="720" alt="Mesa de trabajo 1" src="https://github.com/user-attachments/assets/d5ed4865-7072-43df-86b8-b1e993193917" />
+
+
 # thakurt-sb-multistream-chat
 A chat widget made to use with Streamer Bot
 
